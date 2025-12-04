@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arun Kumar — Student</title>
+  <meta name="description" content="Arun Kumar — Student. Content creator, web developer, and lifelong learner." />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#071027;
+      --muted:#94a3b8;
+      --accent:#7dd3fc;
+      --glass: rgba(255,255,255,0.02);
+      --radius:14px;
+      --gap:18px;
+      --maxw:980px;
+      --fw-strong:700;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient(180deg,var(--bg), #041026 140%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      justify-content:center;
+      padding:28px 18px;
+      line-height:1.45;
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+      display:grid;
+      gap:var(--gap);
+    }
+
+    /* Header */
+    header.card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding:18px;
+      border-radius:var(--radius);
+      display:flex;
+      gap:16px;
+      align-items:center;
+      border:1px solid rgba(255,255,255,0.03);
+      box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+    }
+    .avatar{
+      width:80px;
+      height:80px;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--accent), #60a5fa 60%);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:var(--fw-strong);
+      font-size:28px;
+      color:#012;
+      flex:0 0 80px;
+      box-shadow: 0 6px 18px rgba(2,6,23,0.55);
+    }
+    .hdr-info{display:flex;flex-direction:column;gap:6px}
+    h1.name{margin:0;font-size:20px;font-weight:700}
+    .role{margin:0;color:var(--muted);font-weight:600;font-size:13px}
+    .tag{margin-top:6px;color:var(--muted);font-size:13px}
+
+    /* Layout */
+    main.grid{
+      display:grid;
+      gap:var(--gap);
+      grid-template-columns:1fr;
+    }
+    section.card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding:16px;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,0.025);
+      box-shadow: 0 8px 22px rgba(3,7,18,0.55);
+    }
+    h2{margin:0 0 10px 0;font-size:15px}
+    p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Projects */
+    .projects{display:flex;flex-direction:column;gap:12px}
+    .project{
+      padding:12px;
+      background:var(--glass);
+      border-radius:10px;
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-start;
+      gap:12px;
+      border:1px solid rgba(255,255,255,0.02);
+    }
+    .proj-meta{display:flex;flex-direction:column}
+    .proj-title{font-weight:700;font-size:14px;margin:0}
+    .proj-desc{font-size:13px;color:var(--muted);margin-top:6px}
+    .proj-link{font-size:13px;text-decoration:none;color:var(--accent);font-weight:600}
+
+    /* Skills chips */
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{
+      padding:8px 12px;
+      background: rgba(255,255,255,0.02);
+      border-radius:999px;
+      font-size:13px;
+      color:var(--muted);
+      border:1px solid rgba(255,255,255,0.02);
+    }
+
+    /* Contact */
+    .contact{display:flex;flex-direction:column;gap:10px}
+    .contact a{color:var(--accent);text-decoration:none;font-weight:600}
+    .meta{color:var(--muted);font-size:13px}
+
+    footer{text-align:center;color:var(--muted);font-size:13px;padding:8px 0;opacity:0.95}
+
+    /* Two-column on wider screens */
+    @media(min-width:900px){
+      main.grid{
+        grid-template-columns: 1fr 320px;
+        align-items:start;
+      }
+    }
+
+    /* small adjustments for very small screens */
+    @media(max-width:360px){
+      .avatar{width:64px;height:64px;font-size:22px}
+      header.card{padding:14px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header class="card" aria-label="Header">
+      <div class="avatar" aria-hidden="true">AK</div>
+      <div class="hdr-info">
+        <h1 class="name">Arun Kumar</h1>
+        <div class="role">Student</div>
+        <div class="tag">Content creator • learning web development • curious about new skills</div>
+      </div>
+    </header>
+
+    <main class="grid">
+      <!-- left column -->
+      <div style="display:flex;flex
